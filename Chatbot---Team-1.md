@@ -5,6 +5,8 @@ Welcome to the best chat-team-1
 OrgaBot - persönlicher StudiAssistent
 
 - Wo kann der Chatbot eingesetzt werden?
+   
+Zielgruppe sind Schüler/Studenten, welche jeden Tag die WhatsApp Gruppe Ihrer Fakultät/Klasse mit Fragen nach Ort und Uhrzeit des Kurses bereichern.
 
 - Was kann der Chatbot, was kann er nicht, d.h. was ist der Scope des Chatbots? 
 
