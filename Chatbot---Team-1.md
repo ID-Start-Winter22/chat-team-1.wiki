@@ -1,7 +1,9 @@
-Welcome to the chat-team-1 wiki!
+Welcome to the best chat-team-1
 
-Wo kann der Chatbot eingesetzt werden?
+# VL#28/10 Fragen Präsentation: Kick Off
 
-Was kann der Chatbot, was kann er nicht, d.h. was ist der Scope des Chatbots? 
+- Wo kann der Chatbot eingesetzt werden?
 
-Warum will ich den Chatbot als Nutzer:in verwenden? Was ist unsere Hypothese?
+- Was kann der Chatbot, was kann er nicht, d.h. was ist der Scope des Chatbots? 
+
+- Warum will ich den Chatbot als Nutzer:in verwenden? Was ist unsere Hypothese?
