@@ -1,10 +1,10 @@
 ###  Uni-OrgaBot
 
-* Wo kann der Chatbot eingesetzt werden?
+* **Wo** kann der Chatbot eingesetzt werden?
 
 Der Chatbot soll den Studentenalltag begleiten und Student:innen jederzeit den Zugriff auf wichtige Informationen rund um alle Veranstaltungen liefern - ohne lange Suche auf vielen verschiedenen Plattformen. 
 
-* Was kann der Chatbot, was kann er nicht, d.h. was ist der Scope (/Grenze) des Chatbots? 
+* **Was** kann der Chatbot, was kann er nicht, d.h. was ist der Scope (/Grenze) des Chatbots? 
 
 Uni-OrgaBot kann schnelle Auskunft geben über: 
 
@@ -15,7 +15,7 @@ Uni-OrgaBot kann schnelle Auskunft geben über:
 > Abgabe Zeiträume und andere eingetragene Termine
 
 
-* Warum will ich den Chatbot als Nutzer:in verwenden? Was ist unsere Hypothese?
+* **Warum** will ich den Chatbot als Nutzer:in verwenden? **Was** ist unsere Hypothese?
 
 Informationsbeschaffung kann aufwendig sein und die vielen Plattformen der Hochschule überfordernd. 
 Es wird daher oft auf den beliebten WhatsApp Chat zurückgegriffen um schnell an Infos zu kommen.
