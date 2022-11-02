@@ -15,7 +15,7 @@ Uni-OrgaBot kann schnelle Auskunft geben über:
 > Abgabe Zeiträume und andere eingetragene Termine
 
 
-* **Warum** will ich den Chatbot als Nutzer:in verwenden? **Wie** ist unsere Hypothese?
+* **Warum** will ich den Chatbot als Nutzer:in verwenden? & **Wie** ist unsere Hypothese?
 
 Informationsbeschaffung kann aufwendig sein und die vielen Plattformen der Hochschule überfordernd. 
 Es wird daher oft auf den beliebten WhatsApp Chat zurückgegriffen um schnell an Infos zu kommen.
