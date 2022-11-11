@@ -2,7 +2,7 @@ Welcome to the best chat-team-1
 
 # VL#28/10 Fragen Präsentation: Kick Off
 
-OrgaBot - persönlicher StudiAssistent
+HomiBot - persönlicher StudiAssistent
 
 - Wo kann der Chatbot eingesetzt werden?
    
