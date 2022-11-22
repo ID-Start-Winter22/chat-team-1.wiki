@@ -1,4 +1,4 @@
-###  Uni-OrgaBot
+###  ORGIBot
 
 * **Wo** kann der Chatbot eingesetzt werden?
 
