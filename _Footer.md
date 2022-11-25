@@ -31,5 +31,5 @@ https://miro.com/welcomeonboard/QXJjTk50dzBqUVE2TXByZ1p2akhoVzNMenpiNzNGZjZ6SmVS
 # Unsere Präsentation und Zusammenfassung von Sprint 0 findet ihr gleich hier 
 [Präsentation final.pdf](https://github.com/ID-Start-Winter22/chat-team-1/files/10093744/Prasentation.final.pdf)
  
-#Unseren Sprint 0 Chatbot findet ihr in der OrgiBotSprint0-Branch 
+### Unseren Sprint 0 Chatbot findet ihr in der OrgiBotSprint0-Branch 
 
