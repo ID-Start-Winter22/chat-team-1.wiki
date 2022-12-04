@@ -14,7 +14,7 @@ Zur besseren Übersichtlichkeit können Sie sich die Details des Charakters noch
 
 "_BILD_"
 
-Folgende Dialoge sind mit unserem Chatbot zum Ende von Sprint 1 wählbar:
+Folgende Dialoge sind mit unserem Chatbot zum Ende von Sprint 1 darstellbar:
 
 "_DIALOGE_"
 
