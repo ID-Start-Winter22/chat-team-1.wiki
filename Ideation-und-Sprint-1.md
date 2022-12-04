@@ -29,7 +29,7 @@ Im Informatikteil des aktuellen Sprints widmen wir uns den folgenden Issues, wel
 
 **"-_LINK ZU ISSUES_"**
 
-Jedes unserer Teammitglieder wurde mit der Lösung von mindestens einem Issue beauftragt, welches durch ein anderes Mitglied unserer Mannschaft "gereviewed" wurde.
+Jedes unserer Teammitglieder wurde mit der Lösung von mindestens einem Issue beauftragt, welches durch ein anderes Mitglied unserer Mannschaft "gereviewed" und "geclosed" wurde.
 
 Am Ende von Sprint 1 haben wir alle Issues des Sprints schließen können.
 Die größte Herausforderung bestand im folgenden:
