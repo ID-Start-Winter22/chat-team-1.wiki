@@ -8,11 +8,11 @@ Der Chatbot soll den Studentenalltag begleiten und Student:innen jederzeit den Z
 
 Uni-OrgaBot kann schnelle Auskunft geben über: 
 
-> Veranstaltungszeiten
+ - Veranstaltungszeiten
 
-> Veranstaltungsort (Raumnummer, Online (z.B. inkl.Zoom-Link) oder Präsenz (z.B. inkl.Lageplan) 
+ - Veranstaltungsort (Raumnummer, Online (z.B. inkl.Zoom-Link) oder Präsenz (z.B. inkl.Lageplan) 
 
-> Abgabe Zeiträume und andere eingetragene Termine
+ - Abgabe Zeiträume und andere eingetragene Termine
 
 
 * **Warum** will ich den Chatbot als Nutzer:in verwenden? & **Wie** ist unsere Hypothese?
