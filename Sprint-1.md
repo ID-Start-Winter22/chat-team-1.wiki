@@ -1,0 +1,51 @@
+Im Sprint 1 beschäftigen wir uns hauptsächlich mit der Programmierung eines lauffähigen und interaktiven Prototypen unseres Chatbots.
+Folgende Elemente werden nach Abschluss von Sprint 1 implementiert. Die Grundfunktionen bestehen aus:
+
+ - einem variationsreichen natürlichen Dialog 
+ - einem erkennbaren Charakter des Chatbots
+ - einem funktionierenden Backend, das einfache Logik enthält.
+
+Im Designbereich widmen wir uns der Weitergestaltung unseres Logos, unseres Chatbot-Namens sowie des generellen "Look & Feels" unseres Bots.
+Folgend erhalten Sie einen Überblick zur Geschichte unseres Chatbots:
+
+"_Geschichte_"
+
+Zur besseren Übersichtlichkeit können Sie sich die Details des Charakters noch einmal unter des folgenden Conversation Design Canvas anschauen:
+
+_BILD_
+
+Folgende Dialoge sind mit unserem Chatbot zum Ende von Sprint 1 wählbar:
+
+_DIALOGE_
+
+Zusammenfassend finden Sie folgend noch unsere gesammelten Arbeiten im Bezug auf den Designteil von Sprint 1:
+
+_PDF der Zusammenfassung_
+
+
+***
+
+Im Informatikteil des aktuellen Sprints widmen wir uns den folgenden Issues, welchen wir uns stellen mussten:
+
+-_LINK ZU ISSUES_
+
+Jedes unserer Teammitglieder wurde mit der Lösung von mindestens einem Issue beauftragt, welches durch ein anderes Mitglied unserer Mannschaft "gereviewed" wurde.
+
+Am Ende von Sprint 1 haben wir alle Issues des Sprints schließen können.
+Die größte Herausforderung bestand im folgenden:
+
+_PROBLEME_
+
+Unter diesem Link ist der aktuelle Branch zu Sprint 1 einsehbar, sodass Sie sich einen überblick über den aktuellen Stand der Dinge in Hinsicht 
+auf unsere Programmierarbeit machen können:
+
+_LINK BRANCH SPRINT 1_
+
+Abschließend finden Sie unter folgendem Link die Präsentation von unserem Sprint 1:
+
+
+_Abschlusspräse_
+
+
+
+
