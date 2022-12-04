@@ -1,5 +1,5 @@
 Im Sprint 1 beschäftigen wir uns hauptsächlich mit der Programmierung eines lauffähigen und interaktiven Prototypen unseres Chatbots.
-Folgende Elemente werden nach Abschluss von Sprint 1 implementiert. Die Grundfunktionen bestehen aus:
+Folgende Elemente werden nach Abschluss von Sprint 1 implementiert sein. Die Grundfunktionen bestehen aus:
 
  - einem variationsreichen natürlichen Dialog 
  - einem erkennbaren Charakter des Chatbots
