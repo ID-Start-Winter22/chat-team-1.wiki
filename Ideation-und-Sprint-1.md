@@ -10,7 +10,7 @@ Folgend erhalten Sie einen Überblick zur Geschichte unseres Chatbots:
 
 "_Geschichte_"
 
-Zur besseren Übersichtlichkeit können Sie sich die Details des Charakters noch einmal unter des folgenden Conversation Design Canvas anschauen:
+Zur besseren Übersichtlichkeit können Sie sich die Details des Charakters noch einmal unter der folgenden Conversation Design Canvas anschauen:
 
 "_BILD_"
 
