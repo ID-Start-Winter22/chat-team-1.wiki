@@ -1,6 +1,6 @@
 # ORGIBot
 
-* **Wo** kann der Chatbot eingesetzt werden?
+### * **Wo** kann der Chatbot eingesetzt werden?
 
 Der Chatbot soll den Studentenalltag begleiten und Student:innen jederzeit den Zugriff auf wichtige Informationen rund um alle Veranstaltungen liefern - ohne lange Suche auf vielen verschiedenen Plattformen. 
 
