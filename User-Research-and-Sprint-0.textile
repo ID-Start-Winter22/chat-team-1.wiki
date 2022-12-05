@@ -28,8 +28,9 @@ Wie können wir die Organisation des studentischen Alltags möglichst simpel, in
 3. Verhalten des Chatbots:
  Storyboard (einfügen aus Miro)
 
-# Unsere Präsentation und Zusammenfassung von Sprint 0 findet ihr gleich hier
-Präsentation final.pdf
+## Unsere Präsentation und Zusammenfassung von Sprint 0 findet ihr gleich hier 
+[Präsentation final.pdf](https://github.com/ID-Start-Winter22/chat-team-1/files/10093744/Prasentation.final.pdf)
+ 
+## Unseren Sprint 0 Chatbot findet ihr in der OrgiBotSprint0-Branch 
 
-# Unseren Sprint 0 Chatbot findet ihr in der OrgiBotSprint0-Branch
 https://github.com/ID-Start-Winter22/chat-team-1/tree/OrgiBotSprint0
