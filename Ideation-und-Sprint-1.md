@@ -43,7 +43,7 @@ auf unsere Programmierarbeit machen können:
 
 Unter dem folgenden Link gelangt man zu unserem GitHub Branch für Sprint1:
 
-**[BRN](https://github.com/ID-Start-Winter22/chat-team-1/tree/Sprint1_neu)**
+**[BRANCH SPRINT 1](https://github.com/ID-Start-Winter22/chat-team-1/tree/Sprint1_neu)**
 
 Abschließend finden Sie unter folgendem Link die Präsentation von unserem Sprint 1:
 
