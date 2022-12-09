@@ -37,4 +37,9 @@ https://miro.com/welcomeonboard/QXJjTk50dzBqUVE2TXByZ1p2akhoVzNMenpiNzNGZjZ6SmVS
  
 ## Unseren Sprint 0 Chatbot findet ihr in der OrgiBotSprint0-Branch 
 
-https://github.com/ID-Start-Winter22/chat-team-1/tree/OrgiBotSprint0
+**[SPRINT 0](https://github.com/ID-Start-Winter22/chat-team-1/tree/OrgiBotSprint0)**
+---
+
+## Unseren Sprint 1 Chatbot finden Sie in der Sprint1_neu-Branch
+
+**[SPRINT 1](https://github.com/ID-Start-Winter22/chat-team-1/tree/Sprint1_neu)**
