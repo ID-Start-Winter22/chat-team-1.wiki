@@ -26,7 +26,7 @@ Es wird daher oft auf den beliebten WhatsApp Chat zurückgegriffen um schnell an
 Leider sind aber nicht immer alle gegebenen Informationen eindeutig oder die Antwort lässt auf sich warten. 
 Der Chatbot beantwortet die meist gestelltesten Fragen, immer richtig und sofort. 
 Des Weiteren soll eine humorvolle, aber zugleich motivierende Haltung des Chatbots den Schulalltag auflockern und interessanter gestalten.
-
+***
 Unser Icon:
 ![](https://github.com/ID-Start-Winter22/chat-team-1/blob/OrgiBotSprint0/IMG_0880.PNG)
 
