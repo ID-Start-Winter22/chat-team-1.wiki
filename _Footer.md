@@ -28,8 +28,7 @@ Der Chatbot beantwortet die meist gestelltesten Fragen, immer richtig und sofort
 Des Weiteren soll eine humorvolle, aber zugleich motivierende Haltung des Chatbots den Schulalltag auflockern und interessanter gestalten.
 
 Ein Cluster zur Veranschaulichung des Konzepts rund um die Fragen "Wo?, Wie?, Was?, Warum?" findet sich unter folgendem Link:
-
-https://miro.com/welcomeonboard/QXJjTk50dzBqUVE2TXByZ1p2akhoVzNMenpiNzNGZjZ6SmVSazlXUktlZ0FFdmFLajVSN3ljc2NnT0E5THMzT3wzNDU4NzY0NTM1OTQ0NjEzODczfDI=?share_link_id=750527111163
+**[MIRO]( https://miro.com/welcomeonboard/QXJjTk50dzBqUVE2TXByZ1p2akhoVzNMenpiNzNGZjZ6SmVSazlXUktlZ0FFdmFLajVSN3ljc2NnT0E5THMzT3wzNDU4NzY0NTM1OTQ0NjEzODczfDI=?share_link_id=750527111163)**
 
 
 ## Unsere Präsentation und Zusammenfassung von Sprint 0 findet ihr gleich hier 
