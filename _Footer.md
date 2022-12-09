@@ -1,4 +1,4 @@
-# ORGIBot
+# ORGIBot - (Name wird noch angepasst)
 
 ###  **Wo** kann der Chatbot eingesetzt werden?
 
@@ -6,13 +6,17 @@ Der Chatbot soll den Studentenalltag begleiten und Student:innen jederzeit den Z
 
 ###  **Was** kann der Chatbot, was kann er nicht, d.h. was ist der Scope (/Grenze) des Chatbots? 
 
-Uni-OrgaBot kann schnelle Auskunft geben über: 
+Der Uni-OrgaBot kann schnelle Auskuenfte ueber: 
 
  - Veranstaltungszeiten
 
  - Veranstaltungsort (Raumnummer, Online (z.B. inkl.Zoom-Link) oder Präsenz (z.B. inkl.Lageplan) 
 
  - Abgabe Zeiträume und andere eingetragene Termine
+
+geben.
+
+Er ist jedoch nicht dazu in der Lage eine Schnittstelle zur Kommunikation zwischen Student:innen herzustellen.
 
 
 ###  **Warum** will ich den Chatbot als Nutzer:in verwenden? & **Wie** ist unsere Hypothese?
