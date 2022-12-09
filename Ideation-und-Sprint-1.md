@@ -27,7 +27,7 @@ Zusammenfassend finden Sie folgend noch unsere gesammelten Arbeiten im Bezug auf
 
 Im Informatikteil des aktuellen Sprints widmen wir uns den folgenden Issues, welchen wir uns stellen mussten:
 
-**"-_LINK ZU ISSUES_"**
+**[Link zu Issues](https://github.com/ID-Start-Winter22/chat-team-1/issues)**
 
 Jedes unserer Teammitglieder wurde mit der Lösung von mindestens einem Issue beauftragt, welches durch ein anderes Mitglied unserer Mannschaft "gereviewed" und "geclosed" wurde.
 
@@ -40,6 +40,10 @@ Unter diesem Link ist der aktuelle Branch zu Sprint 1 einsehbar, sodass Sie sich
 auf unsere Programmierarbeit machen können:
 
 **"_[LINK BRANCH SPRINT 1](https://github.com/ID-Start-Winter22/chat-team-1/releases/tag/Sprint1)_"**
+
+Unter dem folgenden Link gelangt man zu unserem GitHub Branch für Sprint1:
+
+**[Branch Sprint 1](https://github.com/ID-Start-Winter22/chat-team-1/tree/Sprint1_neu)**
 
 Abschließend finden Sie unter folgendem Link die Präsentation von unserem Sprint 1:
 
