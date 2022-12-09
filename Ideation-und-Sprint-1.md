@@ -9,15 +9,15 @@ Im Designbereich widmen wir uns der Weitergestaltung unseres Logos, unseres Chat
 Folgend erhalten Sie einen Überblick zur Geschichte unseres Chatbots:
 
 **"_Geschichte_"**
-
+***
 Zur besseren Übersichtlichkeit können Sie sich die Details des Charakters noch einmal unter der folgenden Conversation Design Canvas anschauen:
 
 **"_BILD_"**
-
+***
 Folgende Dialoge sind mit unserem Chatbot zum Ende von Sprint 1 darstellbar:
 
 **"_DIALOGE_"**
-
+***
 Zusammenfassend finden Sie folgend noch unsere gesammelten Arbeiten im Bezug auf den Designteil von Sprint 1:
 
 **"_PDF der Zusammenfassung_"**
@@ -49,7 +49,7 @@ auf unsere Programmierarbeit machen können:
 Unter dem folgenden Link gelangt man zu unserem GitHub Branch für Sprint1:
 
 **[BRANCH SPRINT 1](https://github.com/ID-Start-Winter22/chat-team-1/tree/Sprint1_neu)**
-
+***
 Abschließend finden Sie unter folgendem Link die Präsentation von unserem Sprint 1:
 
 
