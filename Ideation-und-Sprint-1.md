@@ -39,7 +39,7 @@ Die größte Herausforderung bestand im folgenden:
 Unter diesem Link ist der aktuelle "Tag"zu Sprint 1 einsehbar, sodass Sie sich einen überblick über den aktuellen Stand der Dinge in Hinsicht 
 auf unsere Programmierarbeit machen können:
 
-**"_[TAG SPRINT 1](https://github.com/ID-Start-Winter22/chat-team-1/releases/tag/Sprint1)_"**
+**_[TAG SPRINT 1](https://github.com/ID-Start-Winter22/chat-team-1/releases/tag/Sprint1)_**
 
 Unter dem folgenden Link gelangt man zu unserem GitHub Branch für Sprint1:
 
