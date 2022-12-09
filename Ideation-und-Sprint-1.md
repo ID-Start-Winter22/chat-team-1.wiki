@@ -30,7 +30,7 @@ Im Informatikteil des aktuellen Sprints widmen wir uns den folgenden Issues, wel
 **[LINK ZU ISSUES](https://github.com/ID-Start-Winter22/chat-team-1/issues)**
 
 Jedes unserer Teammitglieder wurde mit der Lösung von mindestens einem Issue beauftragt, welches durch ein anderes Mitglied unserer Mannschaft "gereviewed" und "geclosed" wurde.
----
+
 
 Am Ende von Sprint 1 haben wir alle Issues des Sprints schließen können.
 Die größte Herausforderung der jewiligen Issues bestand in folgenden Thematiken:
