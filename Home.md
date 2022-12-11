@@ -46,7 +46,7 @@ Der Chatbot beantwortet die meist gestelltesten Fragen bezüglich der Unialltags
 
 
 
-## und wir sind die Entwickler! <g-emoji class="g-emoji" alias="speech_balloon" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f4ac.png">💬</g-emoji>  ganz nach dem **Motto**: _**"von Studierenden, für Studierende"**_
+## und wir sind die Entwickler! <g-emoji class="g-emoji" alias="speech_balloon" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f4ac.png">💬</g-emoji>                                                       ganz nach dem **Motto**: _**"von Studierenden, für Studierende"**_
 
 <p align="center">
   <img src="https://cdn.discordapp.com/attachments/1040276798690295928/1050886652744175666/Unbenanntes_Projekt-1.png" width="600">
