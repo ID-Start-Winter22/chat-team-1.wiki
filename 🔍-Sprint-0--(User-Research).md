@@ -55,9 +55,10 @@ In der finalen Auswahl standen dann folgende Kandidaten:
 
 ### ▷ Namensideen
 
-Kandidaten: UNITA, Orgi (Organisations-Bot), HOMIE
+Kandidaten: UNITA, Orgi (Organisations-Bot), HOMIE, Archie
 
 Gewinner: Orgi, der klevere Panda
+neuer Gewinner: Archimedes alias Archie
 
 (der Name wird sich gegebenfalls noch ändern)
 
