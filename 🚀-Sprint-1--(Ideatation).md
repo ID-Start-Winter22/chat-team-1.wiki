@@ -56,7 +56,7 @@ Die größte Herausforderung der jewiligen Issues bestand in folgenden Thematike
 Unter diesem Link ist der aktuelle "Tag"zu Sprint 1 einsehbar, sodass Sie sich einen überblick über den aktuellen Stand der Dinge in Hinsicht 
 auf unsere Programmierarbeit machen können:
 
-**_[TAG SPRINT 1](https://github.com/ID-Start-Winter22/chat-team-1/releases/tag/Sprint1)_**
+**_TAG SPRINT 1_**
 ***
 ## Branch
 
