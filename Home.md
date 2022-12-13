@@ -11,7 +11,7 @@ _Leider sind aber nicht immer alle gegebenen Informationen eindeutig - geschweig
 
 
 
-# # **Über Archie**
+# **Über Archie**
 ## **Wer** oder **Was** ist Archie?
 Archie ist ein Chatbot.
 Der Chatbot soll den Studentenalltag begleiten und Student:innen jederzeit den Zugriff auf wichtige Informationen rund um alle Veranstaltungen liefern - ohne lange Suche auf vielen verschiedenen Plattformen.
