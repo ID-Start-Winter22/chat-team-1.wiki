@@ -98,12 +98,12 @@ Die größte Herausforderung der jewiligen Issues bestand in folgenden Thematike
 **"_PROBLEME_"**
 
 ***
-## "Tag" 
+## Tag
 
 Unter diesem Link ist der aktuelle "Tag"zu Sprint 1 einsehbar, sodass Sie sich einen überblick über den aktuellen Stand der Dinge in Hinsicht 
 auf unsere Programmierarbeit machen können:
 
-**_TAG SPRINT 1_**
+**"_TAG SPRINT 1_"**
 ***
 ## Branch
 
