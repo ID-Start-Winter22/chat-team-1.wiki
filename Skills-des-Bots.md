@@ -1,5 +1,7 @@
 # Unsere Intents
 
+Abgesehen von den Standard Intents haben wir noch folgende ergänzt oder angepasst:
+
 
 intent | explanation | example | Zweck
 -- | -- | -- | --
