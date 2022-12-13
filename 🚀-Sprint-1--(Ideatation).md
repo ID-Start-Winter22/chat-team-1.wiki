@@ -31,7 +31,12 @@ Folgend erhalten Sie einen Überblick zur Geschichte unseres Chatbots:
 
 Zur besseren Übersichtlichkeit können Sie sich die Details des Charakters noch einmal unter der folgenden Conversation Design Canvas anschauen:
 
-**"_BILD_"**
+<p align="left">
+  <img src="https://cdn.discordapp.com/attachments/1040271483001389067/1052212979057295380/6FD5B7EF-2B28-4F65-B835-6BFBF9AE9A47.jpeg" width="600">
+</p>
+<p align="left">
+  <img src="https://cdn.discordapp.com/attachments/1040271483001389067/1052212979283791902/BBE33CDE-381A-4186-B5C2-40E0108A5E42.jpeg" width="600">
+</p>
 ***
 ## Dialoge
 
