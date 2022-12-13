@@ -5,8 +5,8 @@
 </p>
 
 ## <g-emoji class="g-emoji" alias="mega" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f4e3.png">📣</g-emoji> Ergeht es dir auch manchmal so? ...
-_... Informationsbeschaffung kann aufwendig sein und die vielen Plattformen der Hochschule überfordern. _
-_Daher greiftst du dann oft auf den beliebten WhatsApp Chat zurück - um schnell an Infos zu kommen. _
+_... Informationsbeschaffung kann aufwendig sein und die vielen Plattformen der Hochschule überfordern._
+_Daher greiftst du dann oft auf den beliebten WhatsApp Chat zurück - um schnell an Infos zu kommen._
 _Leider sind aber nicht immer alle gegebenen Informationen eindeutig - geschweige denn korrekt  ...oder die Antwort lässt auf sich warten._
 
 
