@@ -6,3 +6,7 @@
 
 # 🚀 Sprint 1
 [Ideation und Sprint 1](https://github.com/ID-Start-Winter22/chat-team-1/wiki/%F0%9F%9A%80-Sprint-1--(Ideatation))
+
+# Skills
+
+[Intents](https://github.com/ID-Start-Winter22/chat-team-1/wiki/Skills-des-Bots)
