@@ -60,13 +60,17 @@ Zusammenfassung der essentiellen Eigenschaften von Archie:
 <p align="left">
   <img src="https://cdn.discordapp.com/attachments/1040271483001389067/1052212979283791902/BBE33CDE-381A-4186-B5C2-40E0108A5E42.jpeg" width="600">
 </p>
+
 ***
+
 ## Dialoge
 
 Folgende Dialoge sind mit unserem Chatbot zum Ende von Sprint 1 darstellbar:
 
 **"_DIALOGE_"**
+
 ***
+
 ## Zusammenfassung Design
 
 Zusammenfassend finden Sie folgend noch unsere gesammelten Arbeiten im Bezug auf den Designteil von Sprint 1:
