@@ -92,7 +92,7 @@ Jedes unserer Teammitglieder wurde mit der Lösung von mindestens einem Issue be
 ## Probleme in Sprint 1
 
 Am Ende von Sprint 1 haben wir alle Issues des Sprints schließen können.
-Die größte Herausforderung der jewiligen Issues bestand in folgenden Thematiken:
+Die größte Herausforderung des aktuellen Stands bestand in der folgenden Thematik:
 
 
 **"_PROBLEME_"**
