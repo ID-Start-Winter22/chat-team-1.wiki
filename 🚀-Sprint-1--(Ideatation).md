@@ -67,7 +67,15 @@ Zusammenfassung der essentiellen Eigenschaften von Archie:
 
 Folgende Dialoge sind mit unserem Chatbot zum Ende von Sprint 1 darstellbar:
 
-**"_DIALOGE_"**
+### ChitChat - Beispiel
+<p align="left">
+  <img src="https://cdn.discordapp.com/attachments/1040271483001389067/1052259122835365918/ChitChat_Archie-1.png" width="600px">
+</p>
+
+### ask_for_Lageplan Story - Beispiel
+<p align="left">
+  <img src="https://cdn.discordapp.com/attachments/1040271483001389067/1052260282610749541/ask_for_Lageplan_Archie-1.png" width="250">
+</p>
 
 ***
 
