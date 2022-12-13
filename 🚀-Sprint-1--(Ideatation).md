@@ -6,8 +6,23 @@ Folgende Elemente werden nach Abschluss von Sprint 1 implementiert sein. Die Gru
  - einem variationsreichen natürlichen Dialog 
  - einem erkennbaren Charakter des Chatbots
  - einem funktionierenden Backend, das einfache Logik enthält.
+
+
 ***
 ## Design
+
+Aufgrund der unglücklichen ersten Namenswahl "Orgi" haben wir unseren Charakter überarbeitet:
+Unser neuer Charakter ist eine Eule, namens Archimedes (Spitzname: Archie)
+In der angefügten Zip-Datei ist eine Auswahl der potentiellen Icon-Varianten:
+
+[Archimedes Icon Auswahl.zip](https://github.com/ID-Start-Winter22/chat-team-1/files/10218081/Archimedes.Icon.Auswahl.zip)
+
+Unsere finales Icon ist folgendes:
+
+<p align="center">
+  <img src="https://cdn.discordapp.com/attachments/1040271483001389067/1052212243208618015/Unbenanntes_Projekt-1.png" width="350px">
+</p>
+
 
 Im Designbereich widmen wir uns der Weitergestaltung unseres Logos, unseres Chatbot-Namens sowie des generellen "Look & Feels" unseres Bots.
 Folgend erhalten Sie einen Überblick zur Geschichte unseres Chatbots:
