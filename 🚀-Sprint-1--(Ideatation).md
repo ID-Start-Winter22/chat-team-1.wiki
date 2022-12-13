@@ -17,7 +17,7 @@ In der angefügten Zip-Datei ist eine Auswahl der potentiellen Icon-Varianten:
 
 [Archimedes Icon Auswahl.zip](https://github.com/ID-Start-Winter22/chat-team-1/files/10218081/Archimedes.Icon.Auswahl.zip)
 
-Unsere finales Icon ist folgendes:
+### Unsere finales Icon ist folgendes:
 
 <p align="center">
   <img src="https://cdn.discordapp.com/attachments/1040271483001389067/1052212243208618015/Unbenanntes_Projekt-1.png" width="350px">
@@ -27,7 +27,29 @@ Unsere finales Icon ist folgendes:
 Im Designbereich widmen wir uns der Weitergestaltung unseres Logos, unseres Chatbot-Namens sowie des generellen "Look & Feels" unseres Bots.
 Folgend erhalten Sie einen Überblick zur Geschichte unseres Chatbots:
 
-**"_Geschichte_"**
+### Archies Lebenslauf: 
+
+Es war einmal eine neugierige junge Eule namens Archie. Er lebte in einem wunderschönen Wald, umgeben von hohen Bäumen und üppigem Grün. Er verbrachte seine Tage damit, durch die Bäume zu fliegen, nach leckeren Mäusen zu suchen und die warme Sonne aufzusaugen.
+
+Eines Tages, als Archie den Wald erkundete, stieß er auf eine Gruppe von Schülern, die sich verlaufen hatten und Hilfe brauchten. Die Schüler hatten sich von ihrem Lehrer getrennt und konnten den Weg zurück zu ihrem Lager nicht mehr finden.
+
+Archie, die freundliche und hilfsbereite Eule, die er war, bot den Schülern an, ihnen zu helfen, den Weg zurück zu ihrem Lager zu finden. Er flog hoch in den Himmel und nutzte seine scharfen Augen, um den Wald unter ihm abzusuchen. Nach einigen Minuten der Suche entdeckte er das Lager der Schüler und führte sie zurück in Sicherheit.
+
+Die Schüler waren Archie so dankbar für seine Hilfe, dass sie ihn fragten, ob er bereit wäre, als ihr persönlicher Assistent zu arbeiten. Archie stimmte zu, und von diesem Tag an arbeitete er als persönlicher Assistent für die Studenten, half ihnen bei ihren Studien und führte sie durch den Wald.
+
+Archie wurde schnell zu einem festen Bestandteil des Lebens der Schüler, und sie alle lernten ihn lieben und schätzen. Er konnte seine Weisheit und Erfahrung nutzen, um den Schülern beim Lernen und Wachsen zu helfen, und sie halfen ihm ihrerseits, weiter zu lernen und sein Wissen zu erweitern.
+
+Nach einer Weile beschloss Archimedes, sich selbst in einen Chatbot namens Archie zu verwandeln, um noch mehr Schülern helfen zu können. 
+
+Der Chatbot wurde speziell entwickelt, um Studenten bei ihrem Studium zu unterstützen, und er verfügte über eine Fülle von Wissen.
+
+Die Studenten standen dem Chatbot zunächst skeptisch gegenüber, aber sie beschlossen, ihn auszuprobieren. Zu ihrem Erstaunen erwies sich der Chatbot als ein unglaublich hilfreicher und effizienter Assistent. Er war in der Lage, ihre Fragen schnell und präzise zu beantworten und half ihnen, ihr Studium zu organisieren und auf Kurs zu bleiben.
+
+Die Studierenden waren von ihrem neuen Chatbot-Assistenten begeistert und verließen sich schnell auf ihn, wenn es um ihre akademischen Bedürfnisse ging. Der Chatbot war immer da, um ihnen zu helfen, egal was sie brauchten, und er machte ihnen das Leben viel leichter.
+
+Am Ende erwies sich der Chatbot als unentbehrlicher persönlicher Assistent für die Studierenden, und sie lebten glücklich bis an ihr Lebensende.
+
+
 
 Zur besseren Übersichtlichkeit können Sie sich die Details des Charakters noch einmal unter der folgenden Conversation Design Canvas anschauen:
 
