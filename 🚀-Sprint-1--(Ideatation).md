@@ -51,7 +51,8 @@ Am Ende erwies sich der Chatbot als unentbehrlicher persönlicher Assistent für
 
 
 
-Zur besseren Übersichtlichkeit können Sie sich die Details des Charakters noch einmal unter der folgenden Conversation Design Canvas anschauen:
+### Conversation Design Canvas
+Zusammenfassung der essentiellen Eigenschaften von Archie:
 
 <p align="left">
   <img src="https://cdn.discordapp.com/attachments/1040271483001389067/1052212979057295380/6FD5B7EF-2B28-4F65-B835-6BFBF9AE9A47.jpeg" width="600">
