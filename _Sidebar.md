@@ -9,4 +9,4 @@
 
 # 🪛 Skills
 
-[Intents](https://github.com/ID-Start-Winter22/chat-team-1/wiki/Skills-des-Bots)
+[Intents und Actions](https://github.com/ID-Start-Winter22/chat-team-1/wiki/Skills-des-Bots)
