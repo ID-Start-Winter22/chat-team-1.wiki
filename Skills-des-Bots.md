@@ -13,5 +13,15 @@ funktionsabfrage | Wir wollen fragen was der Bot alles kann | "Was kannst du all
 ask_for_Lageplan | Wir wollen wissen wo ein Gebäude der Uni ist | "Wo ist das R-Gebäude?" | Organisatorisch
 fauler_Student | Wir brauchen ein wenig Aufheiterung bzw. Motivation | "Ich habe keinen Bock auf Uni" | Chit Chat - Humorvoll
 
+# Unsere Actions
+
+Dialog | Action| Antwort 
+-- | -- | -- 
+Begruessung | Hey | Hey, {username} Alles fit, brauchst du Hilfe? |
+Fehlermeldung | Wo habe ich heute Projektmodul | Ich glaube du hast das Fach heute gar nicht. Aber du hast heute: Computational Thinking  |
+Fragen | Wo ist das R-Gebaeude? | Schau mal, hier ist der Lageplan der Hochschule Muenchen: Bild
+Entschuldigungen | Was habe ich am Samstag | Das habe ich entweder nicht verstanden oder du hast was vercheckt und fraegst mich ernsthaft ob du am Wochenende eine Vorlesung hast :)
+Informationen | Was habe ich heute | Computational Thinking, 8:15 - 9:45
+Vorschlaege | Ich bin faul | Mach doch vielleicht mal ein bisschen Sport, dann wird das schon wieder!
 
 
