@@ -83,7 +83,7 @@ Folgende Dialoge sind mit unserem Chatbot zum Ende von Sprint 1 darstellbar:
 
 Zusammenfassend finden Sie folgend noch unsere gesammelten Arbeiten im Bezug auf den Designteil von Sprint 1:
 
-** [Zusammenfassung Design Sprint 1](https://github.com/ID-Start-Winter22/chat-team-1/blob/Sprint1_neu/Zusammenfassung%20Design%20Sprint%201.pdf)**
+**[ZUSAMMENFASSUNG DESIGN SPRINT 1](https://github.com/ID-Start-Winter22/chat-team-1/blob/Sprint1_neu/Zusammenfassung%20Design%20Sprint%201.pdf)**
 
 
 ***
@@ -127,7 +127,7 @@ Unter dem folgenden Link gelangt man zu unserem GitHub Branch für Sprint1:
 Abschließend finden Sie unter folgendem Link die Präsentation von unserem Sprint 1:
 
 
-**[Abschlusspräsentation Sprint 1](https://github.com/ID-Start-Winter22/chat-team-1/blob/Sprint1_neu/Review%20Sprint%201.pdf)**
+**[ABSCHLUSSPRÄSENTATION SPRINT 1](https://github.com/ID-Start-Winter22/chat-team-1/blob/Sprint1_neu/Review%20Sprint%201.pdf)**
 
 
 
