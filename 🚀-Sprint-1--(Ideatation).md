@@ -127,7 +127,7 @@ Unter dem folgenden Link gelangt man zu unserem GitHub Branch für Sprint1:
 Abschließend finden Sie unter folgendem Link die Präsentation von unserem Sprint 1:
 
 
-**"_Abschlusspräse_"**
+**[Abschlusspräsentation Sprint 1](https://github.com/ID-Start-Winter22/chat-team-1/blob/Sprint1_neu/Review%20Sprint%201.pdf)**
 
 
 
