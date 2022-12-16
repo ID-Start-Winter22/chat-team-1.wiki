@@ -119,9 +119,9 @@ auf unsere Programmierarbeit machen können:
 ***
 ## Branch
 
-Unter dem folgenden Link gelangt man zu unserem GitHub Branch für Sprint1:
+Unter dem folgenden Link gelangt man zu unserem aktuellen GitHub Main Branch:
 
-**[BRANCH SPRINT 1](https://github.com/ID-Start-Winter22/chat-team-1/tree/Sprint1_neu)**
+**[MAIN BRANCH](https://github.com/ID-Start-Winter22/chat-team-1/tree/main)**
 ***
 ## Zusammenfassung
 
