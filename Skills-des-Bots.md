@@ -12,6 +12,7 @@ greet | Der Nutzer Grüßt den Bot| "Hallo!" | Chit Chat
 funktionsabfrage | Wir wollen fragen was der Bot alles kann | "Was kannst du alles?" | Organisatorisch
 ask_for_Lageplan | Wir wollen wissen wo ein Gebäude der Uni ist | "Wo ist das R-Gebäude?" | Organisatorisch
 fauler_Student | Wir brauchen ein wenig Aufheiterung bzw. Motivation | "Ich habe keinen Bock auf Uni" | Chit Chat - Humorvoll
+Chatbot_Beleidigen | Wir beleidigen den Chatbot | Du bist blöd. | Chit Chat
 
 # Unsere Actions
 
@@ -23,5 +24,6 @@ Fragen | Wo ist das R-Gebaeude? | Schau mal, hier ist der Lageplan der Hochschul
 Entschuldigungen | Was habe ich am Samstag | Das habe ich entweder nicht verstanden oder du hast was vercheckt und fraegst mich ernsthaft ob du am Wochenende eine Vorlesung hast :)
 Informationen | Was habe ich heute | Computational Thinking, 8:15 - 9:45
 Vorschlaege | Ich bin faul | Mach doch vielleicht mal ein bisschen Sport, dann wird das schon wieder!
+Beleidigung | Du bist blöd. | Eigentlich bist du doch aktuell nur über dich selber sauer.
 
 
