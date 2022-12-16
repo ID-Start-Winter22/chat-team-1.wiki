@@ -114,7 +114,7 @@ Bei der Implementierung der Hauptfunktion in welcher die Nutzer: Innen nach dem 
 Unter diesem Link ist der aktuelle "Tag"zu Sprint 1 einsehbar, sodass Sie sich einen überblick über den aktuellen Stand der Dinge in Hinsicht 
 auf unsere Programmierarbeit machen können:
 
-**[TAG SPRINT 1](https://github.com/ID-Start-Winter22/chat-team-1/releases/tag/Sprint_1)**
+[**[TAG SPRINT 1](https://github.com/ID-Start-Winter22/chat-team-1/releases/tag/Sprint_1)**](https://github.com/ID-Start-Winter22/chat-team-1/tree/Sprint_1)
 ***
 ## Branch
 
