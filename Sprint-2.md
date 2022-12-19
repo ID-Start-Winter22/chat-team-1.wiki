@@ -35,5 +35,39 @@ Dafuer jedoch haben wir unserem Archie ein eigenes zu Hause gegeben, wie in dem 
 Zusammenfassend finden Sie folgend noch unsere gesammelten Arbeiten im Bezug auf den Designteil von Sprint 1:
 
 "**_HIER ZUSAMMENFASSUNG DESIGN SPRINT 2_**"
+***
+# Informatik
+
+## Issues
+
+Im Informatikteil des aktuellen Sprints widmen wir uns den folgenden Issues, welchen wir uns stellen mussten:
+
+[LINK ZU ISSUES](https://github.com/ID-Start-Winter22/chat-team-1/issues)
+
+Jedes unserer Teammitglieder wurde mit der Lösung von mindestens einem Issue beauftragt, welches durch ein anderes Mitglied unserer Mannschaft "gereviewed" und "geclosed" wurde.
+***
+## Probleme in Sprint 2
+
+Am Ende von Sprint 2 haben wir alle Issues des Sprints schließen können. Die größte Herausforderung der jeweiligen Issues bestand in folgenden Thematiken:
+
+"**_HIER PROBLEME SPRINT 2_**"
+***
+## Tag
+
+Unter diesem Link ist der aktuelle "Tag" zu Sprint 2 einsehbar, sodass Sie sich einen überblick über den aktuellen Stand der Dinge in Hinsicht auf unsere Programmierarbeit machen können:
+
+"**_HIER TAG SPRINT 2_**"
+***
+## Branch
+Unter dem folgenden Link gelangt man zu unserem aktuellen GitHub Main Branch:
+
+[MAIN BRANCH](https://github.com/ID-Start-Winter22/chat-team-1/tree/main)
+***
+
+## Zusammenfassung
+
+Abschließend finden Sie unter folgendem Link die Präsentation von unserem Sprint 2:
+
+"**_HIER ABSCHLUSSPRAESENTATION SPRINT 2_**"
 
 
