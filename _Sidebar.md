@@ -1,4 +1,4 @@
-# 🔍Home
+# 🔍 Home
 [Home](https://github.com/ID-Start-Winter22/chat-team-1/wiki)
 
 # 🚀 Sprint 0
