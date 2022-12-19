@@ -101,7 +101,8 @@ Jedes unserer Teammitglieder wurde mit der Lösung von mindestens einem Issue be
 
 Am Ende von Sprint 1 haben wir alle Issues des Sprints schließen können.
 Die größte Herausforderung der jeweiligen Issues bestand in folgenden Thematiken:
-Bei der Implementierung der Hauptfunktion in welcher die Nutzer: Innen nach dem Ort und Zeitpunkt der Vorlesung fragen können, gab es bei der Action Implementierung einige Hürden zu bewältigen. 
+
+ - bei der Implementierung der Hauptfunktion in welcher die Nutzer:Innen nach dem Ort und Zeitpunkt der Vorlesung fragen können, gab es bei der Action Implementierung einige Hürden zu bewältigen. 
 - wie würden die Nutzer: Innen nach dem Raum fragen? 
 - wie würde der Chatbot reagieren wenn die Nutzer: Innen nach einer Vorlesung fragen die nicht an dem erfragtem Tag stattfindet? 
 - wie können wir Fehler vorbeugen ohne die Nutzer: Innen zu frustrieren und trotzdem eine hilfreiche Antwort liefern. 
