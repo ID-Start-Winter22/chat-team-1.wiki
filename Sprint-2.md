@@ -61,7 +61,9 @@ Jedes unserer Teammitglieder wurde mit der Lösung von mindestens einem Issue be
 Am Ende von Sprint 2 haben wir alle Issues des Sprints schließen können. Die größte Herausforderung der jeweiligen Issues bestand in folgenden Thematiken:
 
 "**_HIER PROBLEME SPRINT 2_**"
+
 ***
+
 ## Tag
 
 Unter diesem Link ist der aktuelle "Tag" zu Sprint 2 einsehbar, sodass Sie sich einen überblick über den aktuellen Stand der Dinge in Hinsicht auf unsere Programmierarbeit machen können:
