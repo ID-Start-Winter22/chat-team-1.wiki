@@ -22,9 +22,14 @@ Die Ergebnisse sowie unsere Erkentnisse der Testings finden Sie unter dem folgen
 
 [EVALUATION](https://miro.com/app/board/uXjVP-pEp8g=/?moveToWidget=3458764541141313588&cot=14)
 ***
-Das Look & Feel unseres Chatbots haben wir lediglich geringfuegig angepasst. Gruende hierfuer waren die folgenden:
+Das Look & Feel unseres Chatbots haben wir lediglich geringfügig angepasst. Gründe hierfür waren die folgenden:
 
-"**_HIER GRUENDE WARUM KEINE WEITERE ITERATION IM DESIGN_**"
+ - Nach dem Feedback von Sprint 0 haben wir unser gesamtes Layout bereits überarbeitet
+ - Nach der Layoutüberarbeitung in Sprint 1 und dem daran gefolgtem Feedback wurde das neue Layout sehr gelobt.
+ - In unsren User Testings haben wir durchweg positive Resonanz bezüglich unserem Design/Layout erhalten.
+
+
+
 ***
 Dafuer jedoch haben wir unserem Archie ein eigenes zu Hause gegeben, wie in dem folgendem Bild zu erkennen ist:
 
