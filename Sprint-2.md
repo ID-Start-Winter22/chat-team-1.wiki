@@ -16,7 +16,7 @@ Folgende Elemente werden nach Abschluss von Sprint 2 implementiert bzw. abgeschl
 
 Im Designbereich widmen wir uns in diesem Sprint dem Usability und Concept Testing durch die Verwendung eines Ablaufplans (folgend), welchen wir mit unseren Probanden durchgegangen sind.
 
-[User Testing](https://miro.com/app/board/uXjVP-pEp8g=/?moveToWidget=3458764541141313542&cot=14)
+[USER TESTING](https://miro.com/app/board/uXjVP-pEp8g=/?moveToWidget=3458764541141313542&cot=14)
 ***
 Die Ergebnisse sowie unsere Erkentnisse der Testings finden Sie unter dem folgenden Link.
 
