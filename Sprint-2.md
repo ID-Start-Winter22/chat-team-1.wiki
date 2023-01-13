@@ -20,7 +20,7 @@ Im Designbereich widmen wir uns in diesem Sprint dem Usability und Concept Testi
 ***
 Die Ergebnisse sowie unsere Erkentnisse der Testings finden Sie unter dem folgenden Link.
 
-"**_HIER ERGEBNISSE VON TESTINGS_**"
+[EVALUATION](https://miro.com/app/board/uXjVP-pEp8g=/?moveToWidget=3458764541141313588&cot=14)
 ***
 Das Look & Feel unseres Chatbots haben wir lediglich geringfuegig angepasst. Gruende hierfuer waren die folgenden:
 
