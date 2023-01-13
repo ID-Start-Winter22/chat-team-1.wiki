@@ -28,7 +28,9 @@ Das Look & Feel unseres Chatbots haben wir lediglich geringfuegig angepasst. Gru
 ***
 Dafuer jedoch haben wir unserem Archie ein eigenes zu Hause gegeben, wie in dem folgendem Bild zu erkennen ist:
 
-"**_HIER ARCHIES ZU HAUSE_**"
+<p align="left">
+  <img src="https://cdn.discordapp.com/attachments/1040271483001389067/1063386400692654080/Archie_Home_V1.JPG" width="800">
+</p>
 ***
 ## Zusammenfassung Design
 
