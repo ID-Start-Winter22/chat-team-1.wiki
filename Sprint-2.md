@@ -18,13 +18,14 @@ Im Designbereich widmen wir uns in diesem Sprint dem Usability und Concept Testi
 
 [USER TESTING](https://miro.com/app/board/uXjVP-pEp8g=/?moveToWidget=3458764541141313542&cot=14)
 
-<p align="left">
-  <img src="https://cdn.discordapp.com/attachments/1052590138896695367/1064903916183113779/image.png" width="800">
-</p>
 ***
 Die Ergebnisse sowie unsere Erkentnisse der Testings finden Sie unter dem folgenden Link.
 
 [EVALUATION](https://miro.com/app/board/uXjVP-pEp8g=/?moveToWidget=3458764541141313588&cot=14)
+
+<p align="left">
+  <img src="https://cdn.discordapp.com/attachments/1052590138896695367/1064903916183113779/image.png" width="600">
+</p>
 ***
 Das Look & Feel unseres Chatbots haben wir lediglich geringfügig angepasst. Gründe hierfür waren die folgenden:
 
