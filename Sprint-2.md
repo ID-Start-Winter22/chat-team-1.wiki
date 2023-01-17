@@ -60,7 +60,7 @@ Jedes unserer Teammitglieder wurde mit der Lösung von mindestens einem Issue be
 
 Am Ende von Sprint 2 haben wir alle Issues des Sprints schließen können. Die größte Herausforderung der jeweiligen Issues bestand in folgenden Thematiken:
 
-"**_HIER PROBLEME SPRINT 2_**"
+Im Sprint zwei haben wir uns im Informatikteil auf die Anbindung einer externen Datenbank konzentriert. Ein Workaround musste geschaffen werden, da es nicht möglich war, Stundenpläne und Veranstaltungsorte der einzelnen Module mit der Moodle-API auszulesen, da diese nicht in Moodle eingetragen waren. Daher entschieden wir uns, die Kalenderdatei aus dem Portal "nine" als externe Datenquelle zu verwenden. Wir haben uns beim Coding besonders auf die Verbesserung der Benutzerfreundlichkeit und Fehlerprävention konzentriert, z.B. indem wir eine Implementierung fanden, die Namensgleiche Module unterscheiden kann und Rechtschreibfehler, Auslesefehler des Rasa Frameworks und Falscheingaben des Nutzers ausgleicht. Es war jedoch nicht möglich, Fehler des Rasa Frameworks vollständig zu vermeiden. Unsere Lösung war es, eine personalisierte Antwort zu geben, die den Nutzern zeigt, wie sie die Funktion richtig verwenden können, indem wir einen Text verwenden, der vom Code immer verstanden wird.
 
 ***
 
