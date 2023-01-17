@@ -66,6 +66,10 @@ Zusammenfassend finden Sie folgend noch unsere gesammelten Arbeiten im Bezug auf
 "**_HIER ZUSAMMENFASSUNG DESIGN SPRINT 2_**"
 ***
 # Informatik
+## pip install icalendar
+Es wurde die icalendar Bibliothek verwendet um die Kalender Datei mit den externen Daten einzulesen. 
+
+`pip install icalendar`
 
 ## Ziele Sprint 2
 Ziel ist es den bestehenden Chatbot iterativ zu verbessern. Wir wollen dies umsetzen indem wir: 
