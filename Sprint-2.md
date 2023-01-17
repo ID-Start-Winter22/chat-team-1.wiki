@@ -67,6 +67,14 @@ Zusammenfassend finden Sie folgend noch unsere gesammelten Arbeiten im Bezug auf
 ***
 # Informatik
 
+## Ziele Sprint 2
+Ziel ist es den bestehenden Chatbot iterativ zu verbessern. Wir wollen dies umsetzen indem wir: 
+- Bessere Antworten auf die gestellten Fragen liefern. (Wichtiges konkreter beantworten und die richtige Lösung zur gestellten Frage anbieten)
+- Die Usability verbessern. (Wie gehen wir mit missverstanden Fragen um? Wie kann ich trotzdem eine hilfreiche Antwort liefern?) 
+- Wie schaffen wir Workarounds um Fehler von Rasa auszugleichen? 
+- Wie schaffen wir Errorprevention im Hinblick auf Rechtschreibfehler oder nicht von uns vorausgesehen Nutzereingaben?  
+- Wie erhalten wir den geplanten tone of voice und schaffen eine leichte und eine wünschenswerte Nutzung? 
+
 ## Issues
 
 Im Informatikteil des aktuellen Sprints widmen wir uns den folgenden Issues, welchen wir uns stellen mussten:
@@ -75,11 +83,11 @@ Im Informatikteil des aktuellen Sprints widmen wir uns den folgenden Issues, wel
 
 Jedes unserer Teammitglieder wurde mit der Lösung von mindestens einem Issue beauftragt, welches durch ein anderes Mitglied unserer Mannschaft "gereviewed" und "geclosed" wurde.
 ***
-## Probleme in Sprint 2
+## Probleme und Lösungsstrategien in Sprint 2  
 
 Am Ende von Sprint 2 haben wir alle Issues des Sprints schließen können. Die größte Herausforderung der jeweiligen Issues bestand in folgenden Thematiken:
 
-Im Sprint zwei haben wir uns im Informatikteil auf die Anbindung einer externen Datenbank konzentriert. Ein Workaround musste geschaffen werden, da es nicht möglich war, Stundenpläne und Veranstaltungsorte der einzelnen Module mit der Moodle-API auszulesen, da diese nicht in Moodle eingetragen waren. Daher entschieden wir uns, die Kalenderdatei aus dem Portal "nine" als externe Datenquelle zu verwenden. Wir haben uns beim Coding besonders auf die Verbesserung der Benutzerfreundlichkeit und Fehlerprävention konzentriert, z.B. indem wir eine Implementierung fanden, die Namensgleiche Module unterscheiden kann und Rechtschreibfehler, Auslesefehler des Rasa Frameworks und Falscheingaben des Nutzers ausgleicht. Es war jedoch nicht möglich, Fehler des Rasa Frameworks vollständig zu vermeiden. Unsere Lösung war es, eine personalisierte Antwort zu geben, die den Nutzern zeigt, wie sie die Funktion richtig verwenden können, indem wir einen Text verwenden, der vom Code immer verstanden wird.
+Im Sprint 2 haben wir uns im Informatikteil auf die Anbindung einer externen Datenbank konzentriert. Ein Workaround musste geschaffen werden, da es nicht möglich war, Stundenpläne und Veranstaltungsorte der einzelnen Module mit der Moodle-API auszulesen, da diese nicht in Moodle eingetragen waren. Daher entschieden wir uns, die Kalenderdatei aus dem Portal "nine" als externe Datenquelle zu verwenden. Wir haben uns beim Coding besonders auf die Verbesserung der Benutzerfreundlichkeit und Fehlerprävention konzentriert, z.B. indem wir eine Implementierung fanden, die Namensgleiche Module unterscheiden kann und Rechtschreibfehler, Auslesefehler des Rasa Frameworks und Falscheingaben des Nutzers ausgleicht. Es war jedoch nicht möglich, Fehler des Rasa Frameworks vollständig zu vermeiden. Unsere Lösung war es, eine personalisierte Antwort zu geben, die den Nutzern zeigt, wie sie die Funktion richtig verwenden können, indem wir einen Text verwenden, der vom Code immer verstanden wird.
 
 ## Some Goodies
 ### Handschriftliche Notizen zur Programmierung
@@ -87,6 +95,15 @@ Im Sprint zwei haben wir uns im Informatikteil auf die Anbindung einer externen 
   <img src="https://cdn.discordapp.com/attachments/1052590138896695367/1064893816861106206/Frame_4.jpg" width="600">
 </p>
 
+Das rechte Bild ist eine Skizze wie sie im Buche steht. Schnell das Konzept und ab geht's in den Code, der etwas verständlicher Implementiert wurde.  
+Es beschreibt die Planung einer Filterfunktion, die es schafft immer den passendsten Eintrag in einer Liste zu finden. 
+So werden auch fast Namensgleiche Module wie CT und CT-Praktikum unterschieden. 
+Sie durchsucht eingelesene Wort Schnipsel, gleicht sie mit den Einträgen ab und zählt in einem "True-Counter" wie gut die Schnipsel auf welchen Eintrag zutreffen. 
+Zum ausprobieren: 
+"Wo habe ich mOnt das Fach Com PrAk" 
+Wenn das Fach im Kalender an diesem Tag eingetragen ist, wird Archie verstehen dass er nach montags nach dem CT- Praktikum und nicht nach der Vorlesung gefragt wird. 
+
+Nur mir "Com" versteht Archie, dass die Vorlesung gemeint ist durch den "True-Counter" 
 
 ***
 
