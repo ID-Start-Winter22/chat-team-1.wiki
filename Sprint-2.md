@@ -39,13 +39,14 @@ Die Ergebnisse sowie unsere Erkentnisse der Testings finden Sie unter dem folgen
 
 
 ***
-
+### Unser digitales Zuhause für Archie
 Wir haben unserem Archie ein eigenes zu Hause gegeben, wie in dem folgendem Bild zu erkennen ist:
 
 <p align="left">
   <img src="https://cdn.discordapp.com/attachments/1040271483001389067/1063386400692654080/Archie_Home_V1.JPG" width="500">
 </p>
 
+Das Zuhause ist ebenfalls auf der Chatbot Website integriert. 
 ***
 
 ## Creative Vision
