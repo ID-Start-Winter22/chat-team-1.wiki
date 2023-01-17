@@ -26,8 +26,11 @@ Die Ergebnisse sowie unsere Erkentnisse der Testings finden Sie unter dem folgen
 <p align="left">
   <img src="https://cdn.discordapp.com/attachments/1052590138896695367/1064903916183113779/image.png" width="600">
 </p>
+
 ***
-Das Look & Feel unseres Chatbots haben wir lediglich geringf체gig angepasst. Gr체nde hierf체r waren die folgenden:
+### Das Look & Feel unseres Chatbots ...
+   
+  ...haben wir lediglich geringf체gig angepasst. Gr체nde hierf체r waren die folgenden:
 
  - Nach dem Feedback von Sprint 0 haben wir unser gesamtes Layout bereits 체berarbeitet
  - Nach der Layout체berarbeitung in Sprint 1 und dem daran gefolgtem Feedback wurde das neue Layout sehr gelobt.
@@ -37,7 +40,7 @@ Das Look & Feel unseres Chatbots haben wir lediglich geringf체gig angepasst. Gr�
 
 ***
 
-Dafuer jedoch haben wir unserem Archie ein eigenes zu Hause gegeben, wie in dem folgendem Bild zu erkennen ist:
+Wir haben unserem Archie ein eigenes zu Hause gegeben, wie in dem folgendem Bild zu erkennen ist:
 
 <p align="left">
   <img src="https://cdn.discordapp.com/attachments/1040271483001389067/1063386400692654080/Archie_Home_V1.JPG" width="500">
