@@ -18,10 +18,13 @@ Im Designbereich widmen wir uns in diesem Sprint dem Usability und Concept Testi
 
 [USER TESTING](https://miro.com/app/board/uXjVP-pEp8g=/?moveToWidget=3458764541141313542&cot=14)
 
-***
+Beim User-Testing war uns wichtig darauf zu achten wie sich unsere Probanden verhalten und uns ebenso auf das nicht gesagte wie auch auf das gesagte der testenden zu konzentrieren.
+Während der Tests sind uns wichtige Erkenntnisse der Probanden mitgeteilt worden, welche wir evaluiert und zur Implementierung eingesteuert haben.
 Die Ergebnisse sowie unsere Erkentnisse der Testings finden Sie unter dem folgenden Link.
 
 [EVALUATION](https://miro.com/app/board/uXjVP-pEp8g=/?moveToWidget=3458764541141313588&cot=14)
+
+Nach Durchsicht der gesammelten Ergebnisse hat sich das Team darauf geeinigt sich in Sprint 2 auf die angesprochenen Rechtschreibfehler sowie der Implementierung der Möglichkeit lediglich Teil-Strings der gewünschten Anfrage einzugeben, sodass der Chatbot diese versteht.
 
 <p align="left">
   <img src="https://cdn.discordapp.com/attachments/1052590138896695367/1064903916183113779/image.png" width="600">
