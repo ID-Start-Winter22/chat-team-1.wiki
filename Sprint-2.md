@@ -64,9 +64,10 @@ Das Zuhause ist ebenfalls auf der Chatbot Website integriert.
 
 ## Zusammenfassung Design
 
-Zusammenfassend finden Sie folgend noch unsere gesammelten Arbeiten im Bezug auf den Designteil von Sprint 1:
+Zusammenfassend finden Sie folgend noch unsere gesammelten Arbeiten im Bezug auf den Designteil von Sprint 2:
 
-"**_HIER ZUSAMMENFASSUNG DESIGN SPRINT 2_**"
+[Zusammenfassung_Design_Sprint_2.pdf](https://github.com/ID-Start-Winter22/chat-team-1/files/10455840/Zusammenfassung_Design_Sprint_2.pdf)
+
 ***
 # Informatik
 ## pip install icalendar
@@ -130,6 +131,7 @@ Unter dem folgenden Link gelangt man zu unserem aktuellen GitHub Main Branch:
 
 Abschließend finden Sie unter folgendem Link die Präsentation von unserem Sprint 2:
 
-"**_HIER ABSCHLUSSPRAESENTATION SPRINT 2_**"
+
+[Review Sprint 2.pdf](https://github.com/ID-Start-Winter22/chat-team-1/files/10455837/Review.Sprint.2.pdf)
 
 
