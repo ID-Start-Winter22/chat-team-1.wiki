@@ -131,7 +131,6 @@ Unter dem folgenden Link gelangt man zu unserem aktuellen GitHub Main Branch:
 
 Abschließend finden Sie unter folgendem Link die Präsentation von unserem Sprint 2:
 
-
-[Review Sprint 2.pdf](https://github.com/ID-Start-Winter22/chat-team-1/files/10455837/Review.Sprint.2.pdf)
+[Review Sprint 2.pdf](https://github.com/ID-Start-Winter22/chat-team-1/files/10455950/Review.Sprint.2.pdf)
 
 
