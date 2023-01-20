@@ -119,7 +119,7 @@ Nur mir "Com" versteht Archie, dass die Vorlesung gemeint ist durch den "True-Co
 
 Unter diesem Link ist der aktuelle "Tag" zu Sprint 2 einsehbar, sodass Sie sich einen überblick über den aktuellen Stand der Dinge in Hinsicht auf unsere Programmierarbeit machen können:
 
-(https://github.com/ID-Start-Winter22/chat-team-1/tree/Sprint_2)
+[Tag Sprint_2](https://github.com/ID-Start-Winter22/chat-team-1/tree/Sprint_2)
 ***
 ## Branch
 Unter dem folgenden Link gelangt man zu unserem aktuellen GitHub Main Branch:
