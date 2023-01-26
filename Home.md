@@ -59,3 +59,8 @@ Wir sind Studenten der MUC.DAI Fakultät an der Hochschule München.
 Im Rahmen unseres Projektmoduls "Start" des Studiengangs Informatik und Design (1.Semester),
 gestalten wir unseren ersten eigenen Chatbot inklusive Implementierung. 
 Der Entstehungsprozess besteht aus insgesamt 3 Sprints à 2-3 Wochen. Momentan läuft der Sprint 1.
+
+## Abschlusspräsentation -Final Pitch
+
+[Final Pitch.pdf](https://github.com/ID-Start-Winter22/chat-team-1/files/10510196/Final.Pitch.pdf)
+
