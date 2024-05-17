@@ -1,9 +1,8 @@
 # <g-emoji class="g-emoji" alias="wave" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f44b.png">👋</g-emoji> Please welcome "_**Archie**_" <g-emoji class="g-emoji" alias="wave" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f44b.png">👋</g-emoji> 
 **dein persönlicher Uni-Organizer**
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/1040271483001389067/1052212243208618015/Unbenanntes_Projekt-1.png" width="350px">
+  <img src="https://github-production-user-asset-6210df.s3.amazonaws.com/66225084/331692481-381f877c-60d9-4b49-9580-cc54f759ada5.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240517%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240517T181017Z&X-Amz-Expires=300&X-Amz-Signature=77ecb26dcd7b9a6c0b3178de2dea20a2355375f9d06414bda446c1939c47f8f0&X-Amz-SignedHeaders=host&actor_id=66225084&key_id=0&repo_id=558767485" width="350px">
 </p>
-![ArchieLogoVerbesser](https://github.com/ID-Start-Winter22/chat-team-1/assets/66225084/381f877c-60d9-4b49-9580-cc54f759ada5)
 
 ## <g-emoji class="g-emoji" alias="mega" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f4e3.png">📣</g-emoji> Ergeht es dir auch manchmal so? ...
 _... Informationsbeschaffung kann aufwendig sein und die vielen Plattformen der Hochschule überfordern._
