@@ -50,7 +50,7 @@ Der Chatbot beantwortet die meist gestelltesten Fragen bezüglich der Unialltags
 ### 💬</g-emoji>ganz nach dem **Motto**: _**"von Studierenden, für Studierende"**_
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/1040276798690295928/1050886652744175666/Unbenanntes_Projekt-1.png" width="600">
+  <img src="https://cdn.discordapp.com/attachments/1040268230415097866/1241098047287726181/Unbenanntes_Projekt-1.png?ex=6648f620&is=6647a4a0&hm=d063d89de42cdf0548ffd7d808c7f112416fff14c4761876fd5d20e6f278f098&" width="600">
 </p>
 
 kurz zu uns:
