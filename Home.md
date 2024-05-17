@@ -1,7 +1,7 @@
 # <g-emoji class="g-emoji" alias="wave" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f44b.png">👋</g-emoji> Please welcome "_**Archie**_" <g-emoji class="g-emoji" alias="wave" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f44b.png">👋</g-emoji> 
 **dein persönlicher Uni-Organizer**
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/1040271483001389067/1052212243208618015/Unbenanntes_Projekt-1.png" width="350px" />
+  <img src="https://cdn.discordapp.com/attachments/1040271483001389067/1052212243208618015/Unbenanntes_Projekt-1.png" width="350px">
 </p>
 
 ## <g-emoji class="g-emoji" alias="mega" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f4e3.png">📣</g-emoji> Ergeht es dir auch manchmal so? ...
